@@ -3,7 +3,7 @@ import axios from 'axios';
 import './App.css';
 
 // Point this to your local backend for now
-const API_URL = "http://localhost:5000/api/projects";
+const API_URL = "https://portfolio-project-6x9g.onrender.com/api/projects";
 
 function App() {
   const [projects, setProjects] = useState([]);
